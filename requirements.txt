@@ -1,0 +1,12 @@
+sounddevice
+numpy
+openwakeword
+silero-vad
+faster-whisper
+torch
+torchaudio
+langgraph
+langchain-community
+langchain-core
+langchain-ollama
+pyttsx3
